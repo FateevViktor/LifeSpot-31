@@ -1,0 +1,14 @@
+﻿<Project Sdk="Microsoft.NET.Sdk.Web">
+
+    <PropertyGroup>
+        <TargetFramework>net5.0</TargetFramework>
+    </PropertyGroup>
+
+    <ItemGroup>
+      <None Include="wwwroot\CSS\index.css" />
+      <None Include="wwwroot\JS\about.js" />
+      <None Include="wwwroot\JS\index.js" />
+      <None Include="wwwroot\JS\testing.js" />
+    </ItemGroup>
+
+</Project>

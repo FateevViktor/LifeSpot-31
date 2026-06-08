@@ -1,0 +1,73 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>LifeSpot</title>
+
+    <!--Подключение стилей по относительному пути из внешнего файла-->
+    <link href="../wwwroot/CSS/index.css" rel="stylesheet" type="text/css">
+
+    <!-- Внешний скрипт с функциями -->
+    <script type="text/javascript" src="../wwwroot/JS/index.js"></script>
+
+    <!-- Внутренний скрипт с вызовами функций -->
+    <script>
+        // обработка сессии
+        handleSession(logger, checker /* Коллбек-функции */);
+
+        // функция для получения пользовательского ввода
+        const inputParseFunction = function () {
+            return document.getElementsByTagName('input')[0].value.toLowerCase();
+        }
+    </script>
+</head>
+
+<!--Хедер страницы находится сразу над тегом body-->
+<header id="header-index">
+    <div class="block bordered">
+        <!--Заголовок страницы-->
+        <h1>LifeSpot - Прямые трансляции с улиц Санкт-Петербурга</h1>
+        <!--Параграф-->
+        <p>Покажем, что происходит прямо сейчас</p>
+    </div>
+</header>
+
+<body>
+    <div>
+    <nav>
+        <form>
+            <input type="text" oninput="// Функция объявлена через expression
+                const inputParseFunction = function(){
+                return document.getElementsByTagName('input')[0].value.toLowerCase();
+                }
+
+                // Вызов (функция в аргумент передаётся без круглых скобок)
+                filterContent( inputParseFunction )"
+                   placeholder="Начинайте вводить название видео"
+                   size=50%>
+        </form>
+    </nav>
+    </div>
+
+    <div class="video-container">
+        <iframe src="https://vkvideo.ru/video_ext.php?oid=-18901857&id=456254574&hash=445f758447a65065&hd=4" width="560" height="315" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen=""></iframe>
+        <h3 class="video-title">Невский проспект перекресток с Садовой</h3>
+    </div>
+
+    <div class="video-container">
+        <iframe src="https://vkvideo.ru/video_ext.php?oid=-18901857&id=456254575&hash=20f5f1680eadbae5&hd=4" width="560" height="315" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen=""></iframe>
+        <h3 class="video-title">Метро Пионерская</h3>
+    </div>
+
+    <div class="video-container">
+        <iframe src="https://vkvideo.ru/video_ext.php?oid=-18901857&id=456254570&hash=57beb446a5eccafd&hd=4" width="560" height="315" allow="autoplay; encrypted-media; fullscreen; picture-in-picture; screen-wake-lock;" frameborder="0" allowfullscreen=""></iframe>
+        <h3 class="video-title">Крейсер Аврора</h3>
+    </div>
+</body>
+
+<!--FOOTER-->
+<!--SIDEBAR-->
+
+
+
+</html>
